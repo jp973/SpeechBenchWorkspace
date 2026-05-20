@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "SpeechBench",
+    "slug": "speechbench",
+    "version": "1.0.0",
+    "sdkVersion": "51.0.0",
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "android": {
+      "package": "com.speechbench.app",
+      "permissions": [
+        "RECORD_AUDIO"
+      ]
+    },
+    "ios": {
+      "bundleIdentifier": "com.speechbench.app"
+    },
+    "splash": {
+      "backgroundColor": "#080C14"
+    }
+  }
+}
